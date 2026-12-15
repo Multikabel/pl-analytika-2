@@ -1392,8 +1392,9 @@
 2026-27,A Herczeg,Nottingham Forest,1,15.0,13.0,3.0,1.0,0.0
 2026-27,A Kitchen,Coventry,1,8.0,13.0,0.0,2.0,0.0
 2026-27,A Kitchen,Ipswich,1,13.0,8.0,2.0,0.0,0.0
-2026-27,A Madley,Arsenal,1,10.0,18.0,4.0,4.0,0.0
+2026-27,A Madley,Arsenal,2,8.0,15.0,2.0,2.5,0.0
 2026-27,A Madley,Aston Villa,2,13.0,18.0,2.0,3.5,0.0
+2026-27,A Madley,Bournemouth,1,12.0,6.0,1.0,0.0,0.0
 2026-27,A Madley,Brentford,1,10.0,7.0,2.0,0.0,0.0
 2026-27,A Madley,Chelsea,2,9.0,12.5,1.5,2.0,0.0
 2026-27,A Madley,Coventry,2,12.0,14.5,2.5,1.0,0.0
@@ -1407,11 +1408,12 @@
 2026-27,C Kavanagh,Arsenal,2,10.0,18.0,2.5,3.5,0.0
 2026-27,C Kavanagh,Aston Villa,1,9.0,18.0,1.0,1.0,0.0
 2026-27,C Kavanagh,Bournemouth,1,11.0,14.0,3.0,2.0,0.0
+2026-27,C Kavanagh,Brentford,1,9.0,13.0,1.0,3.0,0.0
 2026-27,C Kavanagh,Brighton & Hove Albion,1,10.0,9.0,2.0,1.0,0.0
 2026-27,C Kavanagh,Chelsea,2,15.0,13.5,4.0,2.5,0.5
 2026-27,C Kavanagh,Crystal Palace,1,6.0,16.0,1.0,3.0,1.0
 2026-27,C Kavanagh,Everton,1,14.0,11.0,2.0,3.0,0.0
-2026-27,C Kavanagh,Fulham,1,13.0,11.0,2.0,2.0,1.0
+2026-27,C Kavanagh,Fulham,2,13.0,10.0,2.5,1.5,0.5
 2026-27,C Kavanagh,Hull,1,11.0,13.0,2.0,2.0,0.0
 2026-27,C Kavanagh,Ipswich,1,16.0,6.0,3.0,1.0,0.0
 2026-27,C Kavanagh,Leeds,1,13.0,9.0,0.0,0.0,0.0
@@ -1435,10 +1437,10 @@
 2026-27,C Pawson,Tottenham,1,14.0,22.0,2.0,2.0,0.0
 2026-27,D England,Arsenal,1,11.0,13.0,1.0,4.0,0.0
 2026-27,D England,Brentford,1,6.0,17.0,1.0,3.0,0.0
-2026-27,D England,Brighton & Hove Albion,1,13.0,11.0,4.0,1.0,0.0
+2026-27,D England,Brighton & Hove Albion,2,12.5,10.0,3.0,1.5,0.0
 2026-27,D England,Coventry,1,12.0,14.0,1.0,2.0,0.0
 2026-27,D England,Crystal Palace,1,14.0,12.0,2.0,1.0,0.0
-2026-27,D England,Everton,1,8.0,14.0,2.0,0.0,0.0
+2026-27,D England,Everton,2,8.5,13.0,2.0,1.0,0.0
 2026-27,D England,Hull,1,10.0,9.0,2.0,1.0,0.0
 2026-27,D England,Ipswich,1,6.0,13.0,1.0,3.0,0.0
 2026-27,D England,Leeds,1,16.0,5.0,2.0,2.0,0.0
@@ -1469,11 +1471,11 @@
 2026-27,J Brooks,Sunderland,1,18.0,11.0,6.0,2.0,1.0
 2026-27,J Brooks,Tottenham,1,16.0,11.0,2.0,1.0,0.0
 2026-27,J Gillett,Arsenal,1,6.0,17.0,1.0,3.0,0.0
-2026-27,J Gillett,Aston Villa,2,14.0,10.0,2.5,3.5,0.0
+2026-27,J Gillett,Aston Villa,3,12.666666666666666,10.333333333333334,2.3333333333333335,3.0,0.0
 2026-27,J Gillett,Bournemouth,3,12.666666666666666,12.333333333333334,2.6666666666666665,2.0,0.0
 2026-27,J Gillett,Brentford,2,16.0,12.5,1.0,3.0,0.0
 2026-27,J Gillett,Chelsea,1,8.0,17.0,4.0,5.0,0.0
-2026-27,J Gillett,Coventry,1,10.0,12.0,0.0,2.0,0.0
+2026-27,J Gillett,Coventry,2,10.5,11.0,1.0,2.0,0.0
 2026-27,J Gillett,Crystal Palace,1,9.0,11.0,1.0,4.0,0.0
 2026-27,J Gillett,Hull,1,11.0,9.0,4.0,1.0,0.0
 2026-27,J Gillett,Manchester City,2,13.0,15.0,1.0,1.5,0.0
@@ -1519,9 +1521,10 @@
 2026-27,P Bankes,Crystal Palace,1,11.0,10.0,2.0,2.0,0.0
 2026-27,P Bankes,Fulham,1,9.0,5.0,3.0,0.0,0.0
 2026-27,P Bankes,Hull,1,7.0,17.0,2.0,4.0,0.0
+2026-27,P Bankes,Ipswich,1,12.0,11.0,4.0,2.0,0.0
 2026-27,P Bankes,Manchester City,1,17.0,21.0,4.0,4.0,0.0
 2026-27,P Bankes,Manchester United,2,12.5,8.5,3.0,2.0,0.5
-2026-27,P Bankes,Newcastle United,1,9.0,15.0,2.0,1.0,0.0
+2026-27,P Bankes,Newcastle United,2,10.0,13.5,2.0,2.5,0.0
 2026-27,P Bankes,Nottingham Forest,1,10.0,11.0,2.0,2.0,0.0
 2026-27,P Bankes,Sunderland,1,10.0,13.0,2.0,2.0,1.0
 2026-27,P Bankes,Tottenham,2,14.0,9.5,1.5,2.0,0.0
@@ -1547,8 +1550,8 @@
 2026-27,R Jones,Manchester City,1,14.0,14.0,0.0,1.0,0.0
 2026-27,R Jones,Manchester United,1,9.0,17.0,3.0,1.0,0.0
 2026-27,R Jones,Newcastle United,2,16.0,13.0,3.5,1.5,0.0
-2026-27,R Jones,Nottingham Forest,1,15.0,14.0,2.0,1.0,0.0
-2026-27,R Jones,Sunderland,1,14.0,14.0,1.0,0.0,0.0
+2026-27,R Jones,Nottingham Forest,2,17.0,13.0,2.5,1.5,0.0
+2026-27,R Jones,Sunderland,2,13.0,16.5,1.5,1.5,0.0
 2026-27,R Jones,Tottenham,1,17.0,17.0,4.0,1.0,0.0
 2026-27,S Attwell,Aston Villa,1,9.0,12.0,1.0,5.0,0.0
 2026-27,S Attwell,Bournemouth,1,13.0,15.0,5.0,2.0,1.0
@@ -1558,8 +1561,8 @@
 2026-27,S Attwell,Everton,2,8.0,9.0,1.5,1.0,0.0
 2026-27,S Attwell,Fulham,1,15.0,13.0,2.0,5.0,0.0
 2026-27,S Attwell,Ipswich,1,12.0,6.0,1.0,2.0,1.0
-2026-27,S Attwell,Leeds,2,15.0,11.5,2.5,2.0,0.0
-2026-27,S Attwell,Liverpool,1,15.0,16.0,3.0,5.0,0.0
+2026-27,S Attwell,Leeds,3,12.666666666666666,13.333333333333334,2.0,2.0,0.0
+2026-27,S Attwell,Liverpool,2,16.0,12.0,2.5,3.0,0.0
 2026-27,S Attwell,Manchester United,1,13.0,16.0,4.0,3.0,0.0
 2026-27,S Attwell,Newcastle United,1,16.0,15.0,5.0,3.0,0.0
 2026-27,S Attwell,Sunderland,1,10.0,14.0,1.0,2.0,0.0
@@ -1569,12 +1572,12 @@
 2026-27,S Barrott,Bournemouth,1,15.0,7.0,4.0,0.0,0.0
 2026-27,S Barrott,Brentford,1,8.0,11.0,1.0,2.0,0.0
 2026-27,S Barrott,Brighton & Hove Albion,1,9.0,13.0,2.0,0.0,0.0
-2026-27,S Barrott,Chelsea,1,7.0,15.0,0.0,4.0,0.0
+2026-27,S Barrott,Chelsea,2,8.0,14.5,2.0,3.0,0.0
 2026-27,S Barrott,Crystal Palace,1,7.0,6.0,0.0,0.0,0.0
 2026-27,S Barrott,Everton,1,5.0,12.0,1.0,2.0,0.0
 2026-27,S Barrott,Fulham,3,10.0,6.333333333333333,1.6666666666666667,0.6666666666666666,0.0
 2026-27,S Barrott,Liverpool,3,13.666666666666666,8.666666666666666,1.6666666666666667,1.3333333333333333,0.0
-2026-27,S Barrott,Manchester City,1,7.0,13.0,2.0,0.0,0.0
+2026-27,S Barrott,Manchester City,2,10.5,11.0,2.0,2.0,0.0
 2026-27,S Barrott,Manchester United,1,7.0,15.0,0.0,1.0,1.0
 2026-27,S Barrott,Nottingham Forest,2,11.5,10.0,1.0,3.0,0.0
 2026-27,S Barrott,Tottenham,1,9.0,13.0,1.0,2.0,0.0
@@ -1582,8 +1585,10 @@
 2026-27,S Hooper,Brighton & Hove Albion,1,16.0,12.0,3.0,4.0,0.0
 2026-27,S Hooper,Chelsea,1,13.0,13.0,4.0,5.0,0.0
 2026-27,S Hooper,Coventry,1,16.0,9.0,2.0,2.0,0.0
+2026-27,S Hooper,Crystal Palace,1,10.0,11.0,2.0,1.0,0.0
 2026-27,S Hooper,Ipswich,1,6.0,20.0,2.0,3.0,0.0
 2026-27,S Hooper,Liverpool,1,13.0,13.0,5.0,4.0,1.0
+2026-27,S Hooper,Manchester United,1,11.0,10.0,1.0,2.0,0.0
 2026-27,S Hooper,Newcastle United,1,12.0,16.0,4.0,3.0,0.0
 2026-27,S Hooper,Sunderland,1,9.0,16.0,2.0,2.0,1.0
 2026-27,T Bramall,Arsenal,1,10.0,13.0,1.0,1.0,0.0
@@ -1605,10 +1610,11 @@
 2026-27,T Harrington,Coventry,1,9.0,15.0,0.0,0.0,1.0
 2026-27,T Harrington,Crystal Palace,1,10.0,18.0,2.0,4.0,0.0
 2026-27,T Harrington,Everton,1,13.0,11.0,3.0,1.0,0.0
-2026-27,T Harrington,Hull,1,10.0,4.0,4.0,1.0,0.0
+2026-27,T Harrington,Hull,2,12.0,6.5,4.0,2.0,0.0
 2026-27,T Harrington,Leeds,1,5.0,13.0,0.0,4.0,0.0
 2026-27,T Harrington,Liverpool,1,18.0,10.0,4.0,2.0,0.0
 2026-27,T Harrington,Newcastle United,1,4.0,10.0,1.0,4.0,0.0
+2026-27,T Harrington,Tottenham,1,9.0,14.0,3.0,4.0,0.0
 2026-27,T Kirk,Chelsea,1,4.0,12.0,1.0,4.0,0.0
 2026-27,T Kirk,Crystal Palace,1,12.0,4.0,4.0,1.0,0.0
 2026-27,T Kirk,Hull,1,13.0,12.0,3.0,3.0,0.0
