@@ -1,6 +1,6 @@
 ﻿update_id,run_at,source_file,rows_read,matches_after_update,status,message
-1,2026-12-18T01:29:28,2022-23.csv,380,380,OK,Replaced validated season
-2,2026-12-18T01:29:30,2023-24.csv,380,760,OK,Replaced validated season
-3,2026-12-18T01:29:32,2024-25.csv,380,1140,OK,Replaced validated season
-4,2026-12-18T01:29:34,2025-26.csv,380,1520,OK,Replaced validated season
-5,2026-12-18T01:29:35,2026-27.csv,150,1670,OK,Replaced validated season
+1,2026-12-19T01:15:57,2022-23.csv,380,380,OK,Replaced validated season
+2,2026-12-19T01:15:59,2023-24.csv,380,760,OK,Replaced validated season
+3,2026-12-19T01:16:00,2024-25.csv,380,1140,OK,Replaced validated season
+4,2026-12-19T01:16:02,2025-26.csv,380,1520,OK,Replaced validated season
+5,2026-12-19T01:16:03,2026-27.csv,150,1670,OK,Replaced validated season
