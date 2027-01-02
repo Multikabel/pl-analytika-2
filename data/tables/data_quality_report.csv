@@ -1,8 +1,8 @@
 ﻿check_name,check_value,status,details,checked_at
-matches,1700.0,OK,,2027-01-01T02:44:06
-team_match_rows,3400.0,OK,Expected exactly two team rows per match,2027-01-01T02:44:06
-duplicate_match_ids,0.0,OK,,2027-01-01T02:44:06
-duplicate_prematch_team_rows,0.0,OK,,2027-01-01T02:44:06
-missing_referees,0.0,OK,,2027-01-01T02:44:06
-missing_foul_targets,0.0,OK,,2027-01-01T02:44:06
-prematch_rows,3400.0,OK,,2027-01-01T02:44:06
+matches,1700.0,OK,,2027-01-02T02:42:16
+team_match_rows,3400.0,OK,Expected exactly two team rows per match,2027-01-02T02:42:16
+duplicate_match_ids,0.0,OK,,2027-01-02T02:42:16
+duplicate_prematch_team_rows,0.0,OK,,2027-01-02T02:42:16
+missing_referees,0.0,OK,,2027-01-02T02:42:16
+missing_foul_targets,0.0,OK,,2027-01-02T02:42:16
+prematch_rows,3400.0,OK,,2027-01-02T02:42:16
